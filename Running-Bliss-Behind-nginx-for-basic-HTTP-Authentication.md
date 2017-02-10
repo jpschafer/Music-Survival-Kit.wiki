@@ -13,9 +13,9 @@ As of the writing of this tutorial, I used 1.10.3 which is the current stable ve
 
 *This tutorial does not describe how to run nginx as a service of that nature, useful tools to handle this would be Firedaemon Pro or to search online for batch scripts which will setup nginx as a service for you. I may add information on this at a later date*
 
-1. extract nginx-1.10.3 to C:/nginx-1.10.3 or another directory of your choosing, it is not an installer so it really doesn't matter, I personally have it loaded on a secondary drive under a folder I called "servers".
+1.. extract nginx-1.10.3 to C:/nginx-1.10.3 or another directory of your choosing, it is not an installer so it really doesn't matter, I personally have it loaded on a secondary drive under a folder I called "servers".
 
-2. go to the conf subfolder and open up nginx.conf in notepad and replace the server configuration with the following.
+2.. go to the conf subfolder and open up nginx.conf in notepad and replace the server configuration with the following.
 
 ```
 	server {
@@ -31,9 +31,9 @@ As of the writing of this tutorial, I used 1.10.3 which is the current stable ve
 	}
 ```
 
-3. If you do not already have cygwin, download and install from here: https://cygwin.com/install.html
+3.. If you do not already have cygwin, download and install from here: https://cygwin.com/install.html
 
-4. Inside of Cygwin run the following command, replacing the username to your choice. Cygwin will then ask you for a password to type, and will read it in a Unix-like fashion. If you're unfamiliar with unix/linux this means that as you type your password the "Password:" field will remain blank so no one can even determine the number of characters of your password.
+4.. Inside of Cygwin run the following command, replacing the username to your choice. Cygwin will then ask you for a password to type, and will read it in a Unix-like fashion. If you're unfamiliar with unix/linux this means that as you type your password the "Password:" field will remain blank so no one can even determine the number of characters of your password.
 
 
 ```
