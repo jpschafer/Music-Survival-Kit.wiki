@@ -17,7 +17,7 @@ As of the writing of this tutorial, I used 1.10.3 which is the current stable ve
 
 2. go to the conf subfolder and open up nginx.conf in notepad and replace the server configuration with the following.
 
-``
+`
  server {
   listen 80;
   server_name localhost;
@@ -28,7 +28,7 @@ As of the writing of this tutorial, I used 1.10.3 which is the current stable ve
   proxy_pass http://localhost:3220;
   proxy_redirect off;
  }
-``
+`
 
 
 
