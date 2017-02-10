@@ -52,9 +52,9 @@ C:\cygwin\home\<Windows_Username>
 Copy the passwords file to the conf subfolder of nginx (same folder as nginx.conf)
 
 ### Run nginx & Access Bliss ###
-7. nginx now has all of the information it needs to run basic HTTP authentication. Run cmd.exe and cd to the directory of nginx. simply run nginx.exe and your server should successfully initialize and be ready to receive requests. If you are having problems with nginx being unable to attach itself to port 80, either try a different port, or make sure you do not have any other applications which may be already using the port (Skype likes to use it and you'll need to disable that under advanced settings).
+nginx now has all of the information it needs to run basic HTTP authentication. Run cmd.exe and cd to the directory of nginx. simply run nginx.exe and your server should successfully initialize and be ready to receive requests. If you are having problems with nginx being unable to attach itself to port 80, either try a different port, or make sure you do not have any other applications which may be already using the port (Skype likes to use it and you'll need to disable that under advanced settings).
 
-8. Type 127.0.0.1 in your browser to access bliss behind nginx. nginx should have a browser pop-up asking for your username and password you created earlier, fill those fields and bliss should successfully get served.
+Type 127.0.0.1 in your browser to access bliss behind nginx. nginx should have a browser pop-up asking for your username and password you created earlier, fill those fields and bliss should successfully get served.
 
 Thank you to Dan for first pushing me in the right direction to setup this myself, as well as being very helpful at support for his own application. This is my first Public Wiki-based tutorial, so please to do not tear me apart for it being disorganized or hard to follow, I will continue to update the format and formalize it more as I learn better Wiki writing practices.
 
