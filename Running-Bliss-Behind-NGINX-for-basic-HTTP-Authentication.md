@@ -27,6 +27,7 @@ As of the writing of this tutorial, I used 1.10.3 which is the current stable ve
 		location / {
 			proxy_pass http://localhost:3220;
 			proxy_redirect off;
+		}
 	}
 ```
 
