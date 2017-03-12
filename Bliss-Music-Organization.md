@@ -1,0 +1,1 @@
+The following is the structure I follow for my Electronic/Everything Else Library. My Library is hopelessly weighted towards electronic music, so to declutter my head of how I want it organized, I have wrote the following page on how I ideally want everything done.
