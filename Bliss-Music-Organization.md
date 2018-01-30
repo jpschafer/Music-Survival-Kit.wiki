@@ -18,13 +18,13 @@ This is the trickiest part due to the sheer "liquidy" nature of genres, where on
 
 ## Album Art ##
 Album art is another tricky issue, which requires answers to a bunch of questions:
-1. What File Format should I use?
+### What File Format should I use? ###
 Answer: PNG
 Rationale: PNG images are losslessly compressed unlike JPEG. The unfortunate truth is though that a lot of album art sources are JPEG, so like converting from MP3 to FLAC, converting from JPEG to PNG seems to be useless, however there are some reasons we still benefit.
 * If source image is NxN pixels, and we resize the raw data to a lower size of MxM and save to PNG, we can effectively obfuscate JPEG artifacting from being visible.
 * if the image is shown in a browser or program that respects the format the image is in (ie. doesn't transcode it to RAW or JPEG on the fly for caching), then we won't have lossy artifacting on the resized images.
 
-2. What Size should I have my album art at?
+### What Size should I have my album art at? ###
 Answer: 1024x1024
 Album art sizes are tricky, not all original sources will provide images at very large resolutions. Typically the original album art is rendered at the minimum required for music stores, some examples:
 * 7digital
@@ -36,7 +36,7 @@ With this in mind, I wanted a size astethically pleasing for larger resolution r
 
 This is slightly over 1000 and is a very nice power of 2 number, while I don't think there is any technical benefit to that for the computer, it is just a nerdy number that comes up a lot in my studies that is easy to remember, and is what some sites commonly use like CD tagging repositories.
 
-3. Should the image be embedded in the file or be stored in the filesystem?
+### Should the image be embedded in the file or be stored in the filesystem? ###
 
 Answer: Both
 
