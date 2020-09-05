@@ -42,3 +42,12 @@ Answer: Both
 
 This is because each file should be able to individually identified with its art as well as a whole, and there are too many technical differences between media servers and programs on what they prefer or can handle, so lets make it easy for ourselves.
 *
+
+## File Names ## 
+I like the following format for my File Structure
+
+```
+<genre_name>/<album_artist>/<album_name>/<discnumber>?|Disk_<discnumber>/|<tracknumber>-<track_name>.<fileextension>
+```
+
+It helps keeps my albums organized by genre, artist and so forth, it also divides albums by disc if they are a CD based album rip. Track number and name as well as file extension is identified. This seems to be the most "elegant" organization structure I've identified so far for common tags that have low variability. 
